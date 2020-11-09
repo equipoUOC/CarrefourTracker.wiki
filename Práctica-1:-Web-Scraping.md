@@ -25,6 +25,9 @@ La araña está programada para actualizar el dataset una vez al día, a las 8:0
 
 Este conjunto de datos busca recoger diariamente información de interés sobre cada producto en  el  supermercado Carrefour.  Durante la  elaboración  de  este  proyecto,  no  solo  buscamos  la extracción de datos, sino también poder llevar un registro donde comparar las subidas y bajadas de precios en un período de tiempo determinado. Por esa razón, hemos programado la araña para que recorra la web diariamente, y así poder remarcar los productos en oferta, cada cuánto tiempo  ocurren  y  su  evolución  en  el  tiempo.  También,  serviría  para  estudiar  el  impacto  que tienen sobre la economía las crisis como la que vivimos actualmente del covid.
 
+## zenodo (DOI)
+DOI asociado al dataset CarrefourDailyTracker: [DOI](https://doi.org/10.5281/zenodo.4265284)
+
 ## Miembros del equipo
 Actividad realizada en conjunto por los alumnos:
 * Ismael Rosende Rey
