@@ -31,9 +31,9 @@ Actividad realizada en conjunto por los alumnos:
 * Chantal López Procopio
 
 ## Ficheros del proyecto
-* **carrefourScraping.py**: programa principal que recorre la web del supermercado online de Carrefour y extrae la información a un fichero CSV.
+* **carrefour_spider.py**: programa principal que recorre la web del supermercado online de Carrefour y extrae la información a un fichero CSV.
 * **CarrefourDailyPricing_fecha.csv**: fichero con los datos generados en la fecha indicada en el nombre.
-* **PRAC1.pdf**: archivo pdf con las respuestas a las preguntas del enunciado
+* **PRAC1_WebScraping.pdf**: archivo pdf con las respuestas a las preguntas del enunciado
 
 ## Recursos
 * Subirats, L., Calvo, M. (2018). Web Scraping. Editorial UOC
